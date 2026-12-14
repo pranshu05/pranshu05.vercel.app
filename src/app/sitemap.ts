@@ -3,7 +3,7 @@ import path from 'path'
 import type { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://pranshu05.vercel.app'
+    const baseUrl = 'https://pranshu05.netlify.app'
     const postsDirectory = path.join(process.cwd(), 'src', 'posts')
     const files = fs.existsSync(postsDirectory) ? fs.readdirSync(postsDirectory) : []
     const posts = files

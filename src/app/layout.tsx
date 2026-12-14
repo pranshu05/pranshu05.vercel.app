@@ -11,13 +11,13 @@ const font = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-    metadataBase: new URL("https://pranshu05.vercel.app"),
+    metadataBase: new URL("https://pranshu05.netlify.app"),
     title: {
         default: "Pranshu Patel | Full Stack Developer Portfolio",
         template: "%s",
     },
     description: "Backend and full-stack developer; Kotlin, Spring Boot, Django, Next.js, TypeScript, PostgreSQL.",
-    authors: [{ name: "Pranshu Patel", url: "https://pranshu05.vercel.app" }],
+    authors: [{ name: "Pranshu Patel", url: "https://pranshu05.netlify.app" }],
     creator: "Pranshu Patel",
     alternates: {
         types: {

@@ -3,7 +3,7 @@ import HomeContainer from "@/components/(home)/HomeContainer"
 
 const title = "Pranshu Patel | Full Stack Developer Portfolio"
 const description = "Backend and full-stack developer, B.Tech ICT at Dhirubhai Ambani University (Gandhinagar). Kotlin, Spring Boot, Django, Next.js, TypeScript, PostgreSQL. Open to remote. Projects, writing, photography."
-const ogImage = `https://pranshu05.vercel.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
+const ogImage = `https://pranshu05.netlify.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
 
 export const metadata: Metadata = {
     title: "Pranshu05 | Full Stack Developer Portfolio",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     openGraph: {
         title,
         description,
-        url: "https://pranshu05.vercel.app",
+        url: "https://pranshu05.netlify.app",
         images: [{ url: ogImage }],
         type: "website",
     },
@@ -29,7 +29,7 @@ export default function HomePage() {
         "image": ogImage,
         "alternateName": "Pranshu05",
         "description": "Backend and full-stack developer; Kotlin, Spring Boot, Django, Next.js, TypeScript, PostgreSQL, Node.js",
-        "url": "https://pranshu05.vercel.app",
+        "url": "https://pranshu05.netlify.app",
         "sameAs": [
             "https://github.com/pranshu05",
             "https://linkedin.com/in/pranshu05",

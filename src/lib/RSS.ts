@@ -13,8 +13,8 @@ export const generateRSSFeed = (posts: Post[]) => {
     const feed = new RSS({
         title: 'Pranshu05 - Full Stack Developer Blog',
         description: 'Technical blog posts about web development, programming, and technology by Pranshu Patel. Covering React, Next.js, TypeScript, and more.',
-        feed_url: 'https://pranshu05.vercel.app/rss.xml',
-        site_url: 'https://pranshu05.vercel.app',
+        feed_url: 'https://pranshu05.netlify.app/rss.xml',
+        site_url: 'https://pranshu05.netlify.app',
         language: 'en',
         pubDate: new Date(),
         ttl: 60,
@@ -26,7 +26,7 @@ export const generateRSSFeed = (posts: Post[]) => {
             {
                 'atom:link': {
                     _attr: {
-                        href: 'https://pranshu05.vercel.app/rss.xml',
+                        href: 'https://pranshu05.netlify.app/rss.xml',
                         rel: 'self',
                         type: 'application/rss+xml'
                     }
@@ -40,8 +40,8 @@ export const generateRSSFeed = (posts: Post[]) => {
         feed.item({
             title: post.frontmatter.title,
             description: description,
-            url: `https://pranshu05.vercel.app/posts/${post.slug}`,
-            guid: `https://pranshu05.vercel.app/posts/${post.slug}`,
+            url: `https://pranshu05.netlify.app/posts/${post.slug}`,
+            guid: `https://pranshu05.netlify.app/posts/${post.slug}`,
             categories: ['Technology', 'Programming', 'Web Development'],
             author: 'Pranshu Patel',
             date: new Date(post.frontmatter.date),
