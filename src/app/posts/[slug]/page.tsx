@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
     const { title, date, description } = postData.frontMatter
     const publishedTime = new Date(date).toISOString()
-    const ogImage = `https://pranshu05.vercel.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
+    const ogImage = `https://pranshu05.netlify.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
 
     return {
         title: `${title} | Pranshu05`,
@@ -63,7 +63,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             type: "article",
             publishedTime,
             modifiedTime: publishedTime,
-            url: `https://pranshu05.vercel.app/posts/${slug}`,
+            url: `https://pranshu05.netlify.app/posts/${slug}`,
             images: [{ url: ogImage }],
         },
         twitter: {
@@ -86,7 +86,7 @@ export default async function BlogPostPage({ params }: PageProps) {
     const { frontMatter, content } = postData
     const { title, date, description, readTime } = frontMatter
     const publishedTime = new Date(date).toISOString()
-    const ogImage = `https://pranshu05.vercel.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
+    const ogImage = `https://pranshu05.netlify.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
     const tocItems = extractToc(content)
 
     const structuredData = {
@@ -98,18 +98,18 @@ export default async function BlogPostPage({ params }: PageProps) {
         "author": {
             "@type": "Person",
             "name": "Pranshu Patel",
-            "url": "https://pranshu05.vercel.app",
+            "url": "https://pranshu05.netlify.app",
         },
         "publisher": {
             "@type": "Person",
             "name": "Pranshu Patel",
-            "url": "https://pranshu05.vercel.app",
+            "url": "https://pranshu05.netlify.app",
         },
         "datePublished": publishedTime,
         "dateModified": publishedTime,
         "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": `https://pranshu05.vercel.app/posts/${slug}`,
+            "@id": `https://pranshu05.netlify.app/posts/${slug}`,
         },
         "wordCount": Math.ceil(readTime * 200),
         "timeRequired": `PT${readTime}M`,

@@ -18,7 +18,7 @@ export interface Post {
 
 const title = "Technical Blog Posts | Pranshu05"
 const description = "Technical blog posts about web development, programming, and technology by Pranshu Patel. Covering React, Next.js, TypeScript, algorithms, and more."
-const ogImage = `https://pranshu05.vercel.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
+const ogImage = `https://pranshu05.netlify.app/api/og?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
 
 export const metadata: Metadata = {
     title: "Technical Blog Posts | Pranshu05",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     openGraph: {
         title,
         description,
-        url: "https://pranshu05.vercel.app/posts",
+        url: "https://pranshu05.netlify.app/posts",
         images: [{ url: ogImage }],
         type: "website",
     },
@@ -90,7 +90,7 @@ export default function BlogPage() {
         "name": "Pranshu05 Technical Blog",
         "image": ogImage,
         "description": description,
-        "url": "https://pranshu05.vercel.app/posts",
+        "url": "https://pranshu05.netlify.app/posts",
         "author": {
             "@type": "Person",
             "name": "Pranshu Patel",
@@ -99,7 +99,7 @@ export default function BlogPage() {
             "@type": "BlogPosting",
             "headline": post.frontmatter.title,
             "description": post.frontmatter.description || "",
-            "url": `https://pranshu05.vercel.app/posts/${post.slug}`,
+            "url": `https://pranshu05.netlify.app/posts/${post.slug}`,
             "datePublished": new Date(post.frontmatter.date).toISOString(),
             "author": {
                 "@type": "Person",

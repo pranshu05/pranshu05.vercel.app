@@ -15,7 +15,7 @@ interface MetaTagsProps {
 }
 
 const MetaTags: React.FC<MetaTagsProps> = ({ title, description, keywords = "Pranshu Patel, Pranshu05, Portfolio, Developer, Designer, Engineer, Full Stack Developer, React, Next.js, TypeScript, JavaScript", ogType = "website", canonicalUrl, publishedTime, modifiedTime, author = "Pranshu Patel", twitterCard = "summary_large_image", structuredData, ogImage }) => {
-    const siteUrl = "https://pranshu05.vercel.app";
+    const siteUrl = "https://pranshu05.netlify.app";
     const fullTitle = title.includes("Pranshu05") ? title : `${title} | Pranshu05`;
 
     return (
